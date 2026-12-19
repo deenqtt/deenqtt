@@ -80,8 +80,8 @@ Shipping production DCIM, 11-protocol gateways, and real-time operator dashboard
     <td width="50%" valign="top">
       <strong>ROS 2 AMR Fleet Control</strong><br />
       <sub>Open Source · <a href="https://github.com/deenqtt/ros2-software-amr">GitHub</a></sub><br /><br />
-      Browser-based ROS 2 Jazzy console for live SLAM costmaps, Nav2 waypoint missions, and auto-docking.<br /><br />
-      <code>ROS 2 Jazzy</code> <code>Vue 3</code> <code>FastAPI</code> <code>TypeScript</code> <code>Docker</code>
+      Multi-robot ROS 2 Jazzy fleet console with Nav2 costmap zones, FIFO station locking, RBAC rosbridge relay, and PySide6 kiosk.<br /><br />
+      <code>ROS 2 Jazzy</code> <code>Vue 3</code> <code>FastAPI</code> <code>TypeScript</code> <code>PySide6</code> <code>Docker ARM64</code>
     </td>
     <td width="50%" valign="top">
       <strong>USB-C PD 60W Smart PSU</strong><br />
