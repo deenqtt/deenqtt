@@ -1,30 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="hero-dark-title hero-dark-desc">
   <title id="hero-dark-title">Deden Hidayat — IoT Developer</title>
-  <desc id="hero-dark-desc">Industrial IoT Platforms, Protocol Middleware, and Real-Time Web Systems by Deden Hidayat at PT GSPE.</desc>
+  <desc id="hero-dark-desc">Signal Gateway brand mark, Industrial IoT Platforms, Protocol Middleware, and Real-Time Web Systems by Deden Hidayat.</desc>
 
   <defs>
-    <!-- Subtle monochrome radial ambient glow -->
     <radialGradient id="ambientGlow" cx="82%" cy="18%" r="62%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.055"/>
       <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.015"/>
-      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Subtle emerald ambient bloom inside telemetry panel -->
     <radialGradient id="telemetryBloom" cx="72%" cy="55%" r="58%">
       <stop offset="0%" stop-color="#22C55E" stop-opacity="0.11"/>
       <stop offset="60%" stop-color="#22C55E" stop-opacity="0.02"/>
-      <stop offset="100%" stop-color="#111114" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0C0C0F" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Area fill under live waveform -->
     <linearGradient id="waveArea" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#22C55E" stop-opacity="0.20"/>
       <stop offset="75%" stop-color="#22C55E" stop-opacity="0.03"/>
       <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Top specular border highlight -->
     <linearGradient id="topHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
       <stop offset="25%" stop-color="#FFFFFF" stop-opacity="0.14"/>
@@ -32,30 +28,26 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Animated signal stroke gradient -->
     <linearGradient id="signalGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#22C55E" stop-opacity="0.35"/>
       <stop offset="50%" stop-color="#4ADE80" stop-opacity="1"/>
       <stop offset="100%" stop-color="#22C55E" stop-opacity="0.85"/>
     </linearGradient>
 
-    <!-- Engineering dot matrix pattern -->
     <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="1.5" cy="1.5" r="1" fill="#27272A"/>
     </pattern>
 
-    <!-- Radial mask to fade grid cleanly toward edges -->
     <radialGradient id="gridMaskGrad" cx="56%" cy="48%" r="58%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.75"/>
-      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
     <mask id="gridFadeMask">
       <rect width="1200" height="280" fill="url(#gridMaskGrad)"/>
     </mask>
 
-    <!-- Soft glow filter for telemetry pulse -->
-    <filter id="pulseGlow" x="-15%" y="-35%" width="130%" height="170%">
+    <filter id="pulseGlow" x="-20%" y="-35%" width="140%" height="170%">
       <feGaussianBlur stdDeviation="2.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
@@ -76,13 +68,17 @@
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
     }
     @keyframes statusPulse {
-      0%, 100% { opacity: 0.95; }
+      0%, 100% { opacity: 1; }
       50% { opacity: 0.45; }
     }
     @keyframes ringPulse {
-      0% { opacity: 0.65; stroke-width: 1.5; }
-      70% { opacity: 0; stroke-width: 7; }
-      100% { opacity: 0; stroke-width: 7; }
+      0% { opacity: 0.7; stroke-width: 1.8; }
+      75% { opacity: 0; stroke-width: 8; }
+      100% { opacity: 0; stroke-width: 8; }
+    }
+    @keyframes logoPacketPulse {
+      0%, 100% { opacity: 1; transform: translateX(0px); }
+      50% { opacity: 0.82; transform: translateX(2.5px); }
     }
     @keyframes waveFlow {
       0% { stroke-dashoffset: 480; }
@@ -107,6 +103,9 @@
     .status-halo {
       animation: ringPulse 2.4s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
     }
+    .logo-packet {
+      animation: logoPacketPulse 2.6s ease-in-out infinite;
+    }
     .signal-primary {
       stroke-dasharray: 115 365;
       animation: waveFlow 3.4s linear infinite;
@@ -126,65 +125,71 @@
 
   <!-- Card Background & Grid -->
   <g clip-path="url(#cardClip)">
-    <rect x="1" y="1" width="1198" height="278" rx="16" fill="#09090B"/>
+    <rect x="1" y="1" width="1198" height="278" rx="16" fill="#050505"/>
     <rect x="1" y="1" width="1198" height="278" fill="url(#ambientGlow)"/>
     <rect x="1" y="1" width="1198" height="278" fill="url(#dotGrid)" mask="url(#gridFadeMask)"/>
-
-    <!-- Subtle vertical editorial guide -->
     <line x1="744" y1="28" x2="744" y2="252" stroke="#18181B" stroke-width="1"/>
   </g>
 
-  <!-- Crisp 1px Outer Border & Specular Highlight -->
-  <rect x="1" y="1" width="1198" height="278" rx="16" fill="none" stroke="#1F1F23" stroke-width="1.2"/>
+  <!-- Outer Border & Specular Beam -->
+  <rect x="1" y="1" width="1198" height="278" rx="16" fill="none" stroke="#1F1F24" stroke-width="1.2"/>
   <line x1="24" y1="1.5" x2="1176" y2="1.5" stroke="url(#topHighlight)" stroke-width="1"/>
   <line x1="24" y1="1.5" x2="1176" y2="1.5" stroke="#FAFAFA" stroke-opacity="0.35" stroke-width="1.2" class="top-beam"/>
 
-  <!-- LEFT COLUMN: Identity & Core Positioning -->
+  <!-- LEFT COLUMN: Brand Mark + Visual Hierarchy -->
   <g>
-    <!-- Live Status Row -->
-    <circle cx="56" cy="52" r="4" fill="none" stroke="#22C55E" class="status-halo"/>
-    <circle cx="56" cy="52" r="4" fill="#22C55E" class="status-core"/>
-    <text x="72" y="56.5" fill="#A1A1AA" font-size="12" font-weight="500" letter-spacing="1.2" class="mono">IOT DEVELOPER · PT GSPE · OPEN TO OPPORTUNITIES</text>
+    <!-- Semantic Availability Pill -->
+    <rect x="48" y="34" width="316" height="28" rx="14" fill="#22C55E" fill-opacity="0.10" stroke="#22C55E" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="64" cy="48" r="3.6" fill="none" stroke="#22C55E" class="status-halo"/>
+    <circle cx="64" cy="48" r="3.6" fill="#22C55E" class="status-core"/>
+    <text x="78" y="52" fill="#E4E4E7" font-size="11" font-weight="500" letter-spacing="1.1" class="mono">IOT DEVELOPER · PT GSPE · AVAILABLE</text>
 
-    <!-- Hero Title -->
-    <text x="48" y="128" fill="#FAFAFA" font-size="48" font-weight="700" letter-spacing="-1.4" class="sans">Deden Hidayat</text>
+    <!-- Signal Gateway Brand Mark + Hero Wordmark -->
+    <g transform="translate(48, 82)">
+      <rect x="0" y="0" width="56" height="56" rx="14" fill="#0E0E12" stroke="#27272A" stroke-width="1.2"/>
+      <g transform="translate(8, 8) scale(0.3333)">
+        <path d="M24 16H61.333C70.538 16 78 23.462 78 32.667C78 34.508 76.508 36 74.667 36H20C17.791 36 16 34.209 16 32V24C16 19.582 19.582 16 24 16Z" fill="#F5F5F7"/>
+        <rect x="16" y="50" width="20" height="20" rx="6" fill="#F5F5F7"/>
+        <rect x="44" y="50" width="38" height="20" rx="10" fill="#F5F5F7"/>
+        <g class="logo-packet">
+          <circle cx="98" cy="60" r="10" fill="none" stroke="#22C55E" class="status-halo"/>
+          <circle cx="98" cy="60" r="10" fill="#22C55E" filter="url(#pulseGlow)"/>
+        </g>
+        <path d="M20 84H74.667C76.508 84 78 85.492 78 87.333C78 96.538 70.538 104 61.333 104H24C19.582 104 16 100.418 16 96V88C16 85.791 17.791 84 20 84Z" fill="#F5F5F7"/>
+      </g>
+    </g>
 
-    <!-- 1-Line Subtitle -->
-    <text x="48" y="164" fill="#A1A1AA" font-size="17" font-weight="400" letter-spacing="-0.1" class="sans">Industrial IoT Platforms · Protocol Middleware · Real-Time Web Systems</text>
+    <text x="120" y="126" fill="#F5F5F7" font-size="46" font-weight="700" letter-spacing="-1.5" class="sans">Deden Hidayat</text>
 
-    <!-- Minimal Monochrome Metric Pills -->
+    <!-- Crisp 1-Line Positioning -->
+    <text x="48" y="168" fill="#A1A1AA" font-size="16.5" font-weight="400" letter-spacing="-0.1" class="sans">Industrial IoT Platforms · Protocol Middleware · Native &amp; Real-Time Systems</text>
+
+    <!-- 8px-Aligned Metric Pills -->
     <g transform="translate(48, 200)">
-      <!-- Pill 1 -->
-      <rect x="0" y="0" width="136" height="34" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+      <rect x="0" y="0" width="136" height="34" rx="8" fill="#0C0C0F" stroke="#27272A" stroke-width="1"/>
       <text x="68" y="21.5" text-anchor="middle" fill="#E4E4E7" font-size="12" font-weight="500" class="mono">11 Protocols</text>
 
-      <!-- Pill 2 -->
-      <rect x="148" y="0" width="168" height="34" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
-      <text x="232" y="21.5" text-anchor="middle" fill="#E4E4E7" font-size="12" font-weight="500" class="mono">29+ IIoT Modules</text>
+      <rect x="148" y="0" width="166" height="34" rx="8" fill="#0C0C0F" stroke="#27272A" stroke-width="1"/>
+      <text x="231" y="21.5" text-anchor="middle" fill="#E4E4E7" font-size="12" font-weight="500" class="mono">29+ IIoT Modules</text>
 
-      <!-- Pill 3 -->
-      <rect x="328" y="0" width="122" height="34" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
-      <text x="389" y="21.5" text-anchor="middle" fill="#E4E4E7" font-size="12" font-weight="500" class="mono">GitOps OTA</text>
+      <rect x="326" y="0" width="122" height="34" rx="8" fill="#0C0C0F" stroke="#27272A" stroke-width="1"/>
+      <text x="387" y="21.5" text-anchor="middle" fill="#E4E4E7" font-size="12" font-weight="500" class="mono">GitOps OTA</text>
 
-      <!-- Pill 4 -->
-      <rect x="462" y="0" width="144" height="34" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
-      <text x="534" y="21.5" text-anchor="middle" fill="#E4E4E7" font-size="12" font-weight="500" class="mono">UNDIRA CS &apos;30</text>
+      <rect x="460" y="0" width="154" height="34" rx="8" fill="#0C0C0F" stroke="#27272A" stroke-width="1"/>
+      <text x="537" y="21.5" text-anchor="middle" fill="#E4E4E7" font-size="12" font-weight="500" class="mono">Rust · TS · Py</text>
     </g>
   </g>
 
   <!-- RIGHT COLUMN: Animated Live Telemetry Module -->
   <g>
-    <!-- Panel Container -->
-    <rect x="772" y="34" width="380" height="212" rx="12" fill="#111114" stroke="#232329" stroke-width="1"/>
+    <rect x="772" y="34" width="380" height="212" rx="12" fill="#0C0C0F" stroke="#232329" stroke-width="1"/>
     <rect x="773" y="35" width="378" height="210" rx="11" fill="url(#telemetryBloom)"/>
 
-    <!-- Panel Header -->
     <circle cx="792" cy="54" r="3" fill="#22C55E" class="status-core"/>
-    <text x="804" y="58" fill="#D4D4D8" font-size="11" font-weight="600" letter-spacing="1" class="mono">LIVE TELEMETRY</text>
+    <text x="804" y="58" fill="#D4D4D8" font-size="11" font-weight="600" letter-spacing="1" class="mono">SIGNAL GATEWAY</text>
     <text x="1132" y="58" text-anchor="end" fill="#71717A" font-size="11" font-weight="500" letter-spacing="0.6" class="mono">MQTT / TLS</text>
     <line x1="772" y1="72" x2="1152" y2="72" stroke="#1F1F23" stroke-width="1"/>
 
-    <!-- Oscilloscope Grid Lines -->
     <g stroke="#1E1E22" stroke-width="1" stroke-dasharray="3 4">
       <line x1="790" y1="98" x2="1134" y2="98"/>
       <line x1="790" y1="128" x2="1134" y2="128"/>
@@ -192,37 +197,30 @@
       <line x1="790" y1="188" x2="1134" y2="188"/>
     </g>
 
-    <!-- Subtle Vertical Grid Markers -->
     <g stroke="#1C1C20" stroke-width="1">
       <line x1="876" y1="84" x2="876" y2="192"/>
       <line x1="962" y1="84" x2="962" y2="192"/>
       <line x1="1048" y1="84" x2="1048" y2="192"/>
     </g>
 
-    <!-- Secondary Harmonic Signal (Static Base + Animated Pulse) -->
     <path d="M 790 162 C 824 162, 838 140, 868 142 C 898 144, 914 170, 948 166 C 982 162, 998 134, 1034 136 C 1070 138, 1094 156, 1134 150"
           fill="none" stroke="#27272A" stroke-width="1.2" stroke-linecap="round"/>
     <path d="M 790 162 C 824 162, 838 140, 868 142 C 898 144, 914 170, 948 166 C 982 162, 998 134, 1034 136 C 1070 138, 1094 156, 1134 150"
           fill="none" stroke="#71717A" stroke-width="1.4" stroke-linecap="round" class="signal-secondary"/>
 
-    <!-- Primary Telemetry Area Fill -->
     <path d="M 790 154 C 818 154, 830 154, 846 154 C 858 154, 866 112, 876 112 C 886 112, 894 172, 906 172 C 918 172, 928 136, 946 136 C 964 136, 974 96, 988 96 C 1002 96, 1010 162, 1024 162 C 1038 162, 1048 122, 1068 122 C 1088 122, 1102 146, 1134 146 L 1134 192 L 790 192 Z"
           fill="url(#waveArea)"/>
 
-    <!-- Primary Telemetry Base Curve -->
     <path d="M 790 154 C 818 154, 830 154, 846 154 C 858 154, 866 112, 876 112 C 886 112, 894 172, 906 172 C 918 172, 928 136, 946 136 C 964 136, 974 96, 988 96 C 1002 96, 1010 162, 1024 162 C 1038 162, 1048 122, 1068 122 C 1088 122, 1102 146, 1134 146"
           fill="none" stroke="#3F3F46" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 
-    <!-- Primary Animated Glowing Signal Pulse -->
     <path d="M 790 154 C 818 154, 830 154, 846 154 C 858 154, 866 112, 876 112 C 886 112, 894 172, 906 172 C 918 172, 928 136, 946 136 C 964 136, 974 96, 988 96 C 1002 96, 1010 162, 1024 162 C 1038 162, 1048 122, 1068 122 C 1088 122, 1102 146, 1134 146"
           fill="none" stroke="url(#signalGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#pulseGlow)" class="signal-primary"/>
 
-    <!-- Key Telemetry Peak Nodes -->
     <circle cx="876" cy="112" r="3.2" fill="#22C55E" class="node-a"/>
     <circle cx="988" cy="96" r="3.5" fill="#4ADE80" class="node-b"/>
     <circle cx="1068" cy="122" r="3.2" fill="#22C55E" class="node-c"/>
 
-    <!-- Panel Footer -->
     <line x1="772" y1="204" x2="1152" y2="204" stroke="#1F1F23" stroke-width="1"/>
     <text x="790" y="229" fill="#71717A" font-size="10.5" font-weight="500" class="mono">EDGE <tspan fill="#E4E4E7" font-weight="600">ARM64</tspan></text>
     <text x="962" y="229" text-anchor="middle" fill="#71717A" font-size="10.5" font-weight="500" class="mono">BROKER <tspan fill="#E4E4E7" font-weight="600">SYNC</tspan></text>
