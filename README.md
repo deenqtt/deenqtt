@@ -6,7 +6,7 @@
 -->
 
 <p align="center">
-  <a href="https://my-porto-coral.vercel.app">
+  <a href="https://dedenportofolio.my.id">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <a href="https://my-porto-coral.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge" /></a>
+  <a href="https://dedenportofolio.my.id"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge" /></a>
   <a href="https://smartrack-software.vercel.app/"><img alt="Live SMARTRACK Demo" src="https://img.shields.io/badge/Live_SMARTRACK_Demo-18181B?style=for-the-badge" /></a>
   <a href="https://www.linkedin.com/in/deden-hidayat-a0b08524a/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge" /></a>
   <a href="mailto:dedenh842@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-18181B?style=for-the-badge" /></a>
@@ -142,5 +142,5 @@ Shipping production DCIM, 11-protocol gateways, and real-time operator dashboard
 </p>
 
 <p align="center">
-  <sub>Open to Industrial IoT, Edge Platform &amp; Full-Stack Web engineering roles — <a href="https://my-porto-coral.vercel.app">my-porto-coral.vercel.app</a> · <a href="mailto:dedenh842@gmail.com">dedenh842@gmail.com</a></sub>
+  <sub>Open to Industrial IoT, Edge Platform &amp; Full-Stack Web engineering roles — <a href="https://dedenportofolio.my.id">dedenportofolio.my.id</a> · <a href="mailto:dedenh842@gmail.com">dedenh842@gmail.com</a></sub>
 </p>
